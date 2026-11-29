@@ -6,7 +6,10 @@ import os
 import httpx
 import streamlit as st
 
-API_BASE = os.environ.get("NOTEVAULT_API_URL", "http://127.0.0.1:8000/api/v1")
+API_BASE = os.environ.get(
+    "NOTEVAULT_API_URL",
+    "https://notevault-production-472554ab.up.railway.app/api/v1",
+)
 
 st.set_page_config(page_title="NoteVault", layout="wide")
 
