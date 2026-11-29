@@ -1,0 +1,9 @@
+{
+  "num_notes": 208,
+  "num_queries": 10,
+  "top_k": 5,
+  "keyword_top5_accuracy": 1.0,
+  "semantic_top5_accuracy": 1.0,
+  "hybrid_top5_accuracy": 1.0,
+  "tag_suggestion_precision_at_3": 0.3333
+}
